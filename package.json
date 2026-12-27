@@ -1,14 +1,17 @@
 {
-  "name": "next-site",
-  "version": "0.1.0",
+  "name": "digital-edge-technologies",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev -p 3000",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "start": "next start -p 3000",
+    "lint": "eslint",
+    "check:render": "node scripts/render-check.cjs"
   },
   "dependencies": {
+    "framer-motion": "^15.0.3",
+    "gsap": "^3.15.1",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"
@@ -20,7 +23,8 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
-    "tailwindcss": "4.3.3",
+    "jsdom": "^28.0.0",
+    "tailwindcss": "^4.3.3",
     "typescript": "^5"
   }
 }
